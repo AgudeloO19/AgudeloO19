@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Jorge Agudelo
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=2500&pause=800&color=00C2FF&center=true&vCenter=true&width=700&lines=Cloud+and+AI+Engineer+in+training;Building+secure+and+scalable+infrastructure;Python+ML+Cybersecurity+Automation" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=2500&pause=800&color=00C2FF&center=true&vCenter=true&width=700&lines=Cloud+and+AI+Engineer;Building+secure+and+scalable+infrastructure;Python+ML+Cybersecurity+Automation" alt="Typing SVG" />
 </p>
 
 ## 🚀 About Me
